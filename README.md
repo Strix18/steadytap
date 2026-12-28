@@ -51,4 +51,4 @@ Set `ADB_PATH` if `adb` is not on your PATH, and `ANDROID_SERIAL` if more than o
 
 ## How it was built
 
-Built with Claude Code. I set the goal and rules and tested it on my own phone.
+I set the goal and the safety rules and tested it on my own phone. Built with the help of Claude Code.
